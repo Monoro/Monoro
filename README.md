@@ -16,14 +16,16 @@ Gosto de aprender desenvolvendo projetos e explorar diferentes áreas da tecnolo
 
 ---
 
+
 ### 🛠️ Tecnologias utilizadas nos meus projetos
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/HTML5-181818?style=for-the-badge&logo=html5&logoColor=E34F26](https://img.shields.io/badge/HTML5-181818?style=for-the-badge\&logo=html5\&logoColor=E34F26)" />
-&#x20; \<img src="[https://img.shields.io/badge/CSS3-181818?style=for-the-badge&logo=css3&logoColor=1572B6](https://img.shields.io/badge/CSS3-181818?style=for-the-badge\&logo=css3\&logoColor=1572B6)" />
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-181818?style=for-the-badge&logo=javascript&logoColor=F7DF1E](https://img.shields.io/badge/JavaScript-181818?style=for-the-badge\&logo=javascript\&logoColor=F7DF1E)" />
-&#x20; \<img src="[https://img.shields.io/badge/SQL-181818?style=for-the-badge&logo=postgresql&logoColor=4169E1](https://img.shields.io/badge/SQL-181818?style=for-the-badge\&logo=postgresql\&logoColor=4169E1)" />
-\</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/HTML5-0d1117?style=for-the-badge&logo=html5&logoColor=E34F26" />
+  <img src="https://img.shields.io/badge/CSS3-0d1117?style=for-the-badge&logo=css3&logoColor=1572B6" />
+  <img src="https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
+  <img src="https://img.shields.io/badge/SQL-0d1117?style=for-the-badge&logo=mysql&logoColor=4479A1" />
+</p>
+
 
 ---
 
@@ -40,12 +42,17 @@ Gosto de aprender desenvolvendo projetos e explorar diferentes áreas da tecnolo
 
 ---
 
-### 📈 GitHub
 
-\<p>
-&#x20; \<img height="160em" src="[https://github-readme-stats.vercel.app/api?username=Monoro&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Monoro\&show_icons=true\&hide_border=true\&bg_color=0d1117\&title_color=58a6ff\&icon_color=58a6ff\&text_color=c9d1d9\&include_all_commits=true)" />
-&#x20; \<img height="160em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Monoro&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9](https://github-readme-stats.vercel.app/api/top-langs/?username=Monoro\&layout=compact\&hide_border=true\&bg_color=0d1117\&title_color=58a6ff\&text_color=c9d1d9)" />
-\</p>
+### 📈 GitHub Stats
+
+<p align="left">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Monoro&show_icons=true&theme=github_dark&hide_border=true&count_private=true" />
+</p>
+
+<p align="left">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Monoro&layout=compact&theme=github_dark&hide_border=true" />
+</p>
+
 
 ---
 
