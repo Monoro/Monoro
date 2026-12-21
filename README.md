@@ -56,3 +56,20 @@ Gosto de aprender desenvolvendo projetos e explorar diferentes áreas da tecnolo
 ---
 
 <p align="center">   <i>Aprendendo, desenvolvendo e evoluindo um projeto de cada vez. </i> </p>
+
+
+---
+
+### 🌐 Meu Website
+
+<p align="center">
+  <a href="https://monoro.github.io/monnoro.com/" target="_blank">
+    <img src="https://img.shields.io/badge/ACESSAR%20MEU%20WEBSITE-0d1117?style=for-the-badge&logo=githubpages&logoColor=58a6ff" alt="Acessar meu website"/>
+  </a>
+</p>
+
+<p align="center">
+  Confira meu website e conheça um pouco mais sobre meus projetos e meu trabalho.
+</p>
+
+---
