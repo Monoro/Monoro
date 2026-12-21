@@ -56,4 +56,4 @@ Gosto de aprender desenvolvendo projetos e explorar diferentes áreas da tecnolo
 
 ---
 
-\<p align="center">   \<i>Aprendendo, desenvolvendo e evoluindo um projeto de cada vez.\</i> \</p>
+<p align="center">   \<i>Aprendendo, desenvolvendo e evoluindo um projeto de cada vez.\</i> \</p>
