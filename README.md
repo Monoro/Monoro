@@ -1,6 +1,6 @@
 # Olá! Eu sou o Luis Claudio 👋
 
-Estudante de **Desenvolvimento de Sistemas**, interessado em tecnologia, programação, Segurança da Informação e Análise de Dados.
+Estudante de **Engenharia de Software**, interessado em tecnologia, programação, Segurança da Informação e Análise de Dados.
 
 Gosto de aprender desenvolvendo projetos e explorar diferentes áreas da tecnologia.
 
