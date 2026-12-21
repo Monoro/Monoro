@@ -8,7 +8,6 @@ Gosto de aprender desenvolvendo projetos e explorar diferentes áreas da tecnolo
 
 ### 🧑‍💻 Sobre mim
 
-- 🎓 Estudante de Desenvolvimento de Sistemas.
 - 💻 Desenvolvendo projetos e aprimorando meus conhecimentos em programação.
 - 🔐 Interesse em Segurança da Informação.
 - 📊 Interesse em Análise de Dados.
